@@ -6,7 +6,7 @@ A simple Terraform module for creating an S3 bucket.
 
 \`\`\`hcl
 module "s3_bucket" {
-  source  = "app.terraform.io/YOUR-ORG/s3-bucket-hdrai}/aws"
+  source  = "app.terraform.io/policy-as-code-training/terraform-aws-s3-bucket-hdrai/aws"
   version = "1.0.0"
   
   bucket_name = "lab4-3-bucket-hdrai"
